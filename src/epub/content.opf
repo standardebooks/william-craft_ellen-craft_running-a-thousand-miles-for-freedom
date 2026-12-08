@@ -38,18 +38,18 @@
 		<meta property="file-as" refines="#fulltitle">Running a Thousand Miles for Freedom</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Fugitive slaves--United States--Biography</dc:subject>
-		<dc:subject id="subject-2">Craft, William</dc:subject>
-		<dc:subject id="subject-3">Craft, Ellen</dc:subject>
-		<dc:subject id="subject-4">Slaves--Georgia--Biography</dc:subject>
-		<dc:subject id="subject-5">Slaves' writings, American</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008121315</meta>
+		<dc:subject id="subject-2">Craft, William</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Craft, Ellen</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Slaves--Georgia--Biography</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Slaves' writings, American</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh88005030</meta>
 		<meta property="schema:genre">Adventure</meta>
